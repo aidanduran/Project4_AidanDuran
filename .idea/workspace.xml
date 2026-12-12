@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2b737bba-5575-4c13-890e-b31e36372d72" name="Changes" comment="Step 5">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="2b737bba-5575-4c13-890e-b31e36372d72" name="Changes" comment="Step 6 and setup starter code display function">
       <change beforePath="$PROJECT_DIR$/Project4_Aidan.py" beforeDir="false" afterPath="$PROJECT_DIR$/Project4_Aidan.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -69,7 +68,7 @@
       <workItem from="1796150387714" duration="496000" />
       <workItem from="1796622204535" duration="152000" />
       <workItem from="1797044258570" duration="149000" />
-      <workItem from="1797044529420" duration="2631000" />
+      <workItem from="1797044529420" duration="2952000" />
     </task>
     <task id="LOCAL-00001" summary="Starter code base">
       <option name="closed" value="true" />
@@ -119,7 +118,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797046603199</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Step 6 and setup starter code display function">
+      <option name="closed" value="true" />
+      <created>1797047385486</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1797047385486</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -132,6 +139,7 @@
     <MESSAGE value="Step 3" />
     <MESSAGE value="Step 4" />
     <MESSAGE value="Step 5" />
-    <option name="LAST_COMMIT_MESSAGE" value="Step 5" />
+    <MESSAGE value="Step 6 and setup starter code display function" />
+    <option name="LAST_COMMIT_MESSAGE" value="Step 6 and setup starter code display function" />
   </component>
 </project>

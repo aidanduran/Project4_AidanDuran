@@ -120,7 +120,9 @@ def main():
         elif choice == "3":
             explorer.display_space()
         elif choice == "4":
-            print("Thank you for playing!")
+            explorer.save_discoveries()
+            explorer.display_space()
+            print("Your mission is now complete!")
         else:
             print("Please enter a valid choice")
 
