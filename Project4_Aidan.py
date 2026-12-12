@@ -32,6 +32,13 @@ class SpaceExplorer:
         self.discoveries.append(random_discovery)
         print(f"You discovered a {random_discovery}!")
         print(f"Discovery color: {random_color}")
+    def view_discoveries(self):
+        if len(self.discoveries) == 0:
+            print("You have not discovered anything yet.")
+        else:
+            print("\nDiscoveries:")
+            for discovery in self.discoveries:
+                print(discovery)
     def display_space(self):
         if len(self.discoveries) == 0:
             print("Explore space first to discover objects!")
@@ -99,7 +106,7 @@ def main():
         if choice == "1":
             explorer.explore()
         elif choice == "2":
-            print("placeholder")
+            explorer.view_discoveries()
         elif choice == "3":
             print("placeholder")
         elif choice == "4":
