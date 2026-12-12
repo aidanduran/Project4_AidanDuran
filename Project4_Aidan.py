@@ -1,5 +1,30 @@
 #Starter Code
 class SpaceExplorer:
+    def __init__(self, explorer_name):
+        self.explorer_name = explorer_name
+        self.planets = [
+            "Mars",
+            "Jupiter",
+            "Saturn",
+            "Neptune",
+            "Venus",
+            "Mercury",
+        ]
+        self.other_objects = [
+            "Star",
+            "Moon",
+            "Comet",
+            "Asteroid",
+            "Trash",
+        ]
+        self.discoveries = []
+        self.colors = [
+            "black",
+            "blue",
+            "purple",
+            "pink",
+            "gray",
+        ]
     def display_space(self):
         if len(self.discoveries) == 0:
             print("Explore space first to discover objects!")
