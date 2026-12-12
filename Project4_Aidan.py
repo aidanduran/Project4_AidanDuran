@@ -76,11 +76,10 @@ class SpaceExplorer:
         plt.tight_layout()
         plt.show()
 
-
-
 def main():
-
-
+    name = input("Please enter your name: ")
+    explorer = SpaceExplorer(name)
+    print(f"Welcome {name}!")
 
 main()
 
