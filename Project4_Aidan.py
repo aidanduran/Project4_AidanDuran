@@ -1,4 +1,5 @@
-#Starter Code
+import random
+
 class SpaceExplorer:
     def __init__(self, explorer_name):
         self.explorer_name = explorer_name
@@ -15,7 +16,7 @@ class SpaceExplorer:
             "Moon",
             "Comet",
             "Asteroid",
-            "Trash",
+            "TinCan",
         ]
         self.discoveries = []
         self.colors = [
@@ -25,6 +26,12 @@ class SpaceExplorer:
             "pink",
             "gray",
         ]
+    def explore(self):
+        random_discovery = random.choice(self.planets + self.other_objects)
+        random_color = random.choice(self.colors)
+        self.discoveries.append(random_discovery)
+        print(f"You discovered a {random_discovery}!")
+        print(f"Discovery color: {random_color}")
     def display_space(self):
         if len(self.discoveries) == 0:
             print("Explore space first to discover objects!")
@@ -90,7 +97,7 @@ def main():
 
         choice = input("Enter your choice: ")
         if choice == "1":
-            print("placeholder")
+            explorer.explore()
         elif choice == "2":
             print("placeholder")
         elif choice == "3":
@@ -99,7 +106,6 @@ def main():
             print("Thank you for playing!")
         else:
             print("Please enter a valid choice")
-
 
 main()
 
