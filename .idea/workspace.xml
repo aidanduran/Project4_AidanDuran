@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2b737bba-5575-4c13-890e-b31e36372d72" name="Changes" comment="Step 3">
+    <list default="true" id="2b737bba-5575-4c13-890e-b31e36372d72" name="Changes" comment="Step 5">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Project4_Aidan.py" beforeDir="false" afterPath="$PROJECT_DIR$/Project4_Aidan.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -68,7 +69,7 @@
       <workItem from="1796150387714" duration="496000" />
       <workItem from="1796622204535" duration="152000" />
       <workItem from="1797044258570" duration="149000" />
-      <workItem from="1797044529420" duration="1738000" />
+      <workItem from="1797044529420" duration="2631000" />
     </task>
     <task id="LOCAL-00001" summary="Starter code base">
       <option name="closed" value="true" />
@@ -102,7 +103,23 @@
       <option name="project" value="LOCAL" />
       <updated>1797045932308</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Step 4">
+      <option name="closed" value="true" />
+      <created>1797046315132</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1797046315132</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Step 5">
+      <option name="closed" value="true" />
+      <created>1797046603199</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1797046603199</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -113,6 +130,8 @@
     <MESSAGE value="Step 1" />
     <MESSAGE value="Step 2" />
     <MESSAGE value="Step 3" />
-    <option name="LAST_COMMIT_MESSAGE" value="Step 3" />
+    <MESSAGE value="Step 4" />
+    <MESSAGE value="Step 5" />
+    <option name="LAST_COMMIT_MESSAGE" value="Step 5" />
   </component>
 </project>

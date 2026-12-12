@@ -1,4 +1,6 @@
 import random
+import matplotlib.pyplot as plt
+from pathlib import Path
 
 class SpaceExplorer:
     def __init__(self, explorer_name):
@@ -89,6 +91,14 @@ class SpaceExplorer:
         plt.axis("off")
         plt.tight_layout()
         plt.show()
+    def save_discoveries(self):
+        discoveries_file = Path("space_discoveries.txt")
+        with discoveries_file.open("w") as discovery_file:
+            discovery_file.write(f"Explorer: {self.explorer_name}\n")
+            discovery_file.write("Discoveries:\n")
+            for discovery in self.discoveries:
+                discovery_file.write(f"{discovery}\n")
+        print("Your discoveries were saved to space_discoveries.txt")
 
 def main():
     name = input("Please enter your name: ")
@@ -108,7 +118,7 @@ def main():
         elif choice == "2":
             explorer.view_discoveries()
         elif choice == "3":
-            print("placeholder")
+            explorer.display_space()
         elif choice == "4":
             print("Thank you for playing!")
         else:
