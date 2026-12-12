@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2b737bba-5575-4c13-890e-b31e36372d72" name="Changes" comment="Starter code base">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="2b737bba-5575-4c13-890e-b31e36372d72" name="Changes" comment="Step 2">
       <change beforePath="$PROJECT_DIR$/Project4_Aidan.py" beforeDir="false" afterPath="$PROJECT_DIR$/Project4_Aidan.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -69,7 +68,7 @@
       <workItem from="1796150387714" duration="496000" />
       <workItem from="1796622204535" duration="152000" />
       <workItem from="1797044258570" duration="149000" />
-      <workItem from="1797044529420" duration="971000" />
+      <workItem from="1797044529420" duration="1393000" />
     </task>
     <task id="LOCAL-00001" summary="Starter code base">
       <option name="closed" value="true" />
@@ -79,7 +78,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796622274527</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Step 1">
+      <option name="closed" value="true" />
+      <created>1797045512783</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797045512783</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Step 2">
+      <option name="closed" value="true" />
+      <created>1797045631457</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1797045631457</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -87,6 +102,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Starter code base" />
-    <option name="LAST_COMMIT_MESSAGE" value="Starter code base" />
+    <MESSAGE value="Step 1" />
+    <MESSAGE value="Step 2" />
+    <option name="LAST_COMMIT_MESSAGE" value="Step 2" />
   </component>
 </project>

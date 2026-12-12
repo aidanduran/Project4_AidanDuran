@@ -80,6 +80,26 @@ def main():
     name = input("Please enter your name: ")
     explorer = SpaceExplorer(name)
     print(f"Welcome {name}!")
+    choice = ""
+    while choice != "4":
+        print("\nSpace Explorer Game")
+        print("1. Explore space")
+        print("2. View discoveries")
+        print("3. Display space scene")
+        print("4. Save and quit")
+
+        choice = input("Enter your choice: ")
+        if choice == "1":
+            print("placeholder")
+        elif choice == "2":
+            print("placeholder")
+        elif choice == "3":
+            print("placeholder")
+        elif choice == "4":
+            print("Thank you for playing!")
+        else:
+            print("Please enter a valid choice")
+
 
 main()
 
