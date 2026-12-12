@@ -22,11 +22,11 @@ class SpaceExplorer:
         ]
         self.discoveries = []
         self.colors = [
-            "black",
-            "blue",
-            "purple",
-            "pink",
-            "gray",
+            "Black",
+            "Blue",
+            "Purple",
+            "Pink",
+            "Gray",
         ]
     def explore(self):
         random_discovery = random.choice(self.planets + self.other_objects)
